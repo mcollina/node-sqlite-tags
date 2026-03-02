@@ -29,7 +29,7 @@
   "homepage": "https://github.com/mcollina/node-sqlite-tags#readme",
   "devDependencies": {
     "eslint": "^9.22.0",
-    "neostandard": "^0.12.1"
+    "neostandard": "^0.13.0"
   },
   "dependencies": {
     "mnemonist": "^0.40.3"
